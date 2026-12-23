@@ -4,7 +4,7 @@
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](pyproject.toml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
 
-[🇺🇸 English](README.md) | [🇨🇳 中文](README.zh-CN.md)
+[🇺🇸 English](README.md) | [🇨🇳 中文说明](README.zh-CN.md)
 
 **A durable side-effect runtime for AI agents.**
 
